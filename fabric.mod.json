@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "espmod",
+  "version": "${version}",
+  "name": "Player Info Overlay",
+  "description": "Client-side overlay: player outlines, held item, and armor status.",
+  "authors": [
+    "you"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.espmod.EspModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.8",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "espmod.mixins.json"
+  ]
+}

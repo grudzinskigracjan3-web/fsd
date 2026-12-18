@@ -1,0 +1,10 @@
+{
+  "key.espmod.open_menu": "Otwórz menu moda",
+  "key.espmod.toggle_outlines": "Przełącz obrysy graczy",
+  "key.espmod.toggle_items": "Przełącz etykiety przedmiotów w ręku",
+  "key.espmod.toggle_armor": "Przełącz etykiety pancerza",
+  "category.espmod.general": "Nakładka informacji o graczach",
+  "key.espmod.toggle_hitboxes": "Przełącz kolorowe hitboxy",
+  "key.espmod.apply_fps": "Zastosuj ustawienia pod FPS",
+  "key.espmod.toggle_xray": "Przełącz x-ray"
+}

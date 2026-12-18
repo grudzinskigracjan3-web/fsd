@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.example.espmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftClientMixin",
+    "EntityMixin",
+    "EntityRenderDispatcherMixin",
+    "BlockXrayMixin",
+    "ChunkOcclusionMixin",
+    "GammaMixin",
+    "WeatherMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

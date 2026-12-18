@@ -1,0 +1,10 @@
+{
+  "key.espmod.open_menu": "Open mod menu",
+  "key.espmod.toggle_outlines": "Toggle player outlines",
+  "key.espmod.toggle_items": "Toggle held item labels",
+  "key.espmod.toggle_armor": "Toggle armor labels",
+  "category.espmod.general": "Player Info Overlay",
+  "key.espmod.toggle_hitboxes": "Toggle coloured hitboxes",
+  "key.espmod.apply_fps": "Apply FPS settings preset",
+  "key.espmod.toggle_xray": "Toggle x-ray"
+}
